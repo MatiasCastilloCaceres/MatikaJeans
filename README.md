@@ -9,6 +9,7 @@ Sitio web oficial de MatiKaJeans, una tienda de jeans de calidad, cómodos y con
 - Información de contacto y WhatsApp
 - Diseño responsivo
 - Optimizado para Vercel
+- Configuración de Git correcta para Vercel deployment
 
 ## Tecnologías
 
